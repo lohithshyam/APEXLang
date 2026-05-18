@@ -1,0 +1,13 @@
+authentication no-auth (
+    name: no Auth
+    type: noAuth
+    settings {
+        username: nobody
+    }
+)
+
+authentication oracle-apex-accounts (
+    name: Oracle APEX Accounts
+    type: oracleApexAccounts
+)
+

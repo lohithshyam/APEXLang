@@ -1,0 +1,54 @@
+app WELCOME (
+    name: Introduction to APEX 26.1
+    logo {
+        type: text
+        text: APEX + AI = Awesome
+    }
+    navigation {
+        homeUrl: {
+            page: 1
+        }
+        loginUrl: {
+            page: LOGIN
+        }
+    }
+    navigationMenu {
+        listTemplate: @/side-navigation-menu
+        templateOptions: [
+            #DEFAULT#
+            js-defaultCollapsed
+            js-navCollapsed--hidden
+            t-TreeNav--styleA
+        ]
+        list: @navigation-menu
+    }
+    navigationBar {
+        list: @navigation-bar
+        listTemplate: @/navigation-bar
+        templateOptions: #DEFAULT#
+    }
+    userInterface {
+        currentTheme: @universal-theme
+        globalPage: 0
+        addBuiltWithApexToFooter: false
+    }
+    appFormatMasks {
+        date: DS
+        timestamp: DS
+        timestampTimeZone: DS
+    }
+    authentication {
+        scheme: @no-auth
+    }
+    sessionStateProtection {
+        checksumSalt: 9BF8CE62CA1CCFA1164B99D07836D4CAF84801472947644DD7F81F8CF31C418D
+    }
+
+    substitution APP_NAME (
+        value {
+            staticValue: APEX + AI = Awesome
+        }
+    )
+
+)
+
